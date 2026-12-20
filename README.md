@@ -1,128 +1,84 @@
 # Massey BVSc Pre-selection Preparation Programme
 
-**Study commitment:** 8–10 hours per week  
-**Target:** Prepare for Massey University BVSc pre-selection semester.
+**Study commitment:** ~9 hours per week  
+**Duration:** 8 weeks  
+**Purpose:** Academic familiarisation only for the four pre-selection courses (123104, 162101, 124103, 199103). Not a substitute for the semester.
 
-## Week 1: Chemistry Foundations and Cell Structure
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Chemistry | Atomic structure: protons, neutrons, electrons, atomic number and isotopes | [OpenStax Chemistry Ch. 2](https://openstax.org/details/books/chemistry-2e) |
-| Tuesday | Chemistry | Elements, periodic table, chemical symbols, compounds and molecules | [Khan Academy Chemistry](https://www.khanacademy.org/science/chemistry) |
-| Wednesday | Cell Biology | Animal cell structure, organelles, nucleus, mitochondria, ribosomes and cell membrane | [OpenStax Biology Ch. 4](https://openstax.org/details/books/biology-2e) |
-| Thursday | Chemistry | Atomic mass, electron configuration and chemical formulas | [Khan Academy Chemistry](https://www.khanacademy.org/science/chemistry) |
-| Friday | Cell Biology | Prokaryotic vs eukaryotic cells; plant vs animal cells | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Saturday | Revision | Draw and label an animal cell; identify 20 elements; atomic structure exercises | [Khan Academy](https://www.khanacademy.org/science/chemistry) |
-
-## Week 2: Chemical Bonding and Cell Membranes
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Chemistry | Ionic bonding, electron transfer and ions | [OpenStax Chemistry Ch. 7](https://openstax.org/details/books/chemistry-2e) |
-| Tuesday | Chemistry | Covalent bonding, electron sharing, molecular structures and polarity | [PhET Molecule Polarity](https://phet.colorado.edu/en/simulations/molecule-polarity) |
-| Wednesday | Cell Biology | Cell membrane structure, phospholipid bilayers and membrane proteins | [OpenStax Biology Ch. 5](https://openstax.org/details/books/biology-2e) |
-| Thursday | Chemistry | Hydrogen bonds, intermolecular forces and properties of water | [Khan Academy Chemistry](https://www.khanacademy.org/science/chemistry) |
-| Friday | Cell Biology | Diffusion, osmosis, active transport and concentration gradients | [PhET Biology](https://phet.colorado.edu/en/simulations/filter?subjects=biology) |
-| Saturday | Revision | Draw a phospholipid bilayer; explain osmosis and compare ionic and covalent bonds | [Khan Academy Biology](https://www.khanacademy.org/science/biology) |
-
-## Week 3: Chemical Reactions, Acids and Bases
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Chemistry | Chemical reactions, reactants, products and balancing equations | [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) |
-| Tuesday | Chemistry | The mole, molar mass and basic stoichiometric calculations | [Khan Academy Chemistry](https://www.khanacademy.org/science/chemistry) |
-| Wednesday | Chemistry | Acids, bases, pH and hydrogen ion concentration | [PhET pH Scale](https://phet.colorado.edu/en/simulations/ph-scale) |
-| Thursday | Chemistry | Chemical equilibrium, reaction rates and energy changes | [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) |
-| Friday | Cell Biology | Enzymes, substrates, active sites and factors affecting enzyme activity | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Saturday | Cell Biology | ATP, cellular respiration, glycolysis and mitochondria | [Khan Academy Biology](https://www.khanacademy.org/science/biology) |
-
-## Week 4: Organic Chemistry, DNA and Genetics
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Chemistry | Organic chemistry, carbon atoms and functional groups | [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) |
-| Tuesday | Chemistry | Carbohydrates, monosaccharides, polysaccharides and biological functions | [OpenStax Biology Ch. 3](https://openstax.org/details/books/biology-2e) |
-| Wednesday | Chemistry | Lipids, fatty acids, triglycerides and phospholipids | [OpenStax Biology Ch. 3](https://openstax.org/details/books/biology-2e) |
-| Thursday | Chemistry | Amino acids, peptide bonds, proteins and protein structure | [Khan Academy Biology](https://www.khanacademy.org/science/biology) |
-| Friday | Cell Biology | DNA, RNA, chromosomes, genes and DNA replication | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Saturday | Cell Biology | Transcription, translation and protein synthesis | [PhET Gene Expression](https://phet.colorado.edu/en/simulations/gene-expression-essentials) |
-
-## Week 5: Physics, Mathematics and Biophysical Principles
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Mathematics | Algebra, rearranging equations, fractions, ratios and percentages | [Khan Academy Mathematics](https://www.khanacademy.org/math) |
-| Tuesday | Mathematics | SI units, scientific notation and conversions: mg, g, kg, mL and L | [OpenStax Physics](https://openstax.org/details/books/college-physics-2e) |
-| Wednesday | Physics | Speed, velocity, acceleration and motion | [OpenStax Physics Ch. 2–3](https://openstax.org/details/books/college-physics-2e) |
-| Thursday | Physics | Newton's laws, forces, equilibrium and friction | [OpenStax Physics Ch. 4–5](https://openstax.org/details/books/college-physics-2e) |
-| Friday | Physics | Work, energy, power and conservation of energy | [OpenStax Physics Ch. 7](https://openstax.org/details/books/college-physics-2e) |
-| Saturday | Physics | Pressure, fluids, heat, temperature and heat transfer | [OpenStax Physics Ch. 11–15](https://openstax.org/details/books/college-physics-2e) |
-
-## Week 6: Animal Biology, Evolution and Ecology
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Animal Biology | Animal classification, taxonomy and vertebrates vs invertebrates | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Tuesday | Biology | Evolution, natural selection and adaptation | [Khan Academy Biology](https://www.khanacademy.org/science/biology) |
-| Wednesday | Biology | Phylogenetic trees, evolutionary relationships and biodiversity | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Thursday | Ecology | Ecosystems, food chains, food webs and energy flow | [Khan Academy Biology](https://www.khanacademy.org/science/biology) |
-| Friday | Ecology | Population dynamics, conservation and environmental change | [NZ Department of Conservation](https://www.doc.govt.nz/) |
-| Saturday | Animal Biology | Animal welfare, human-animal relationships and New Zealand biodiversity | [Massey University](https://www.massey.ac.nz/) |
-
-## Week 7: Integrated Biological and Physical Sciences
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Chemistry | Molecular interactions, polarity, acids, bases and equilibrium | [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) |
-| Tuesday | Cell Biology | Cell structure, membranes, transport and cellular metabolism | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Wednesday | Cell Biology | Genetics, DNA, RNA, protein synthesis and enzymes | [Khan Academy Biology](https://www.khanacademy.org/science/biology) |
-| Thursday | Physics | Fluids, pressure, energy and heat transfer in biological systems | [OpenStax Physics](https://openstax.org/details/books/college-physics-2e) |
-| Friday | Animal Biology | Animal adaptations, ecology, evolution and environmental influences | [NZ Department of Conservation](https://www.doc.govt.nz/) |
-| Saturday | Integration | Apply Chemistry, Biology and Physics to animal physiology and biological examples | [OpenStax Textbooks](https://openstax.org/subjects) |
-
-## Week 8: Final Assessment and Revision
-
-| Day | Subject | Topics to study | Online sources |
-|---|---|---|---|
-| Monday | Chemistry | Atomic structure, bonding, reactions, pH and organic molecules | [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) |
-| Tuesday | Cell Biology | Cells, membranes, DNA, proteins and metabolism | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Wednesday | Physics | Motion, forces, energy, pressure and heat | [OpenStax Physics](https://openstax.org/details/books/college-physics-2e) |
-| Thursday | Mathematics | Calculations, conversions, algebra and graphs | [Khan Academy Mathematics](https://www.khanacademy.org/math) |
-| Friday | Animal Biology | Evolution, classification, biodiversity and ecology | [OpenStax Biology](https://openstax.org/details/books/biology-2e) |
-| Saturday | Mock examination | Four subject tests, review mistakes and identify remaining gaps | Personal notes and practice questions |
+### Weekly Hour Targets
+| Subject | Hours/week |
+|---------|------------|
+| Chemistry | 3.0 |
+| Cell Biology | 2.0 |
+| Physics & Mathematics | 2.0 |
+| Animals & the Environment | 1.0–1.5 |
+| Integration / active recall | 1.0–1.5 |
+| **Total** | **~9** |
 
 ---
 
-## Weekly Study Hours
+## Full 8-Week Study Plan
 
-| Subject | Hours per week |
-|---|---:|
-| Chemistry | 3.5 |
-| Cell Biology | 2 |
-| Physics and Mathematics | 1.5 |
-| Animal Biology and Ecology | 1 |
-| Revision and testing | 1 |
-| **Total** | **9 hours** |
+| Week | Day | Subject | Topics to study | Explicit online source |
+|------|-----|---------|-----------------|------------------------|
+| **1** | Monday | Chemistry | Atomic structure: protons, neutrons, electrons, atomic number, isotopes | [OpenStax Chemistry 2e – Chapter 2](https://openstax.org/books/chemistry-2e/pages/2-introduction) |
+|  | Tuesday | Chemistry | Elements, periodic table, chemical symbols, compounds and molecules | [Khan Academy – Atoms, compounds and ions](https://www.khanacademy.org/science/chemistry/atomic-structure-and-properties) |
+|  | Wednesday | Cell Biology | Animal cell structure, organelles (nucleus, mitochondria, ribosomes, cell membrane) | [OpenStax Biology 2e – Chapter 4](https://openstax.org/books/biology-2e/pages/4-introduction) |
+|  | Thursday | Chemistry | Atomic mass, electron configuration, chemical formulas | [Khan Academy – Electron configuration](https://www.khanacademy.org/science/chemistry/electronic-structure-of-atoms) |
+|  | Friday | Cell Biology | Prokaryotic vs eukaryotic cells; plant vs animal cells | [OpenStax Biology 2e – Chapter 4](https://openstax.org/books/biology-2e/pages/4-introduction) |
+|  | Saturday | Revision | Draw & label an animal cell; identify 20 key elements; atomic structure exercises | [Khan Academy Chemistry practice](https://www.khanacademy.org/science/chemistry) + personal notes |
+| **2** | Monday | Chemistry | Ionic bonding, electron transfer and ions | [OpenStax Chemistry 2e – Chapter 7](https://openstax.org/books/chemistry-2e/pages/7-introduction) |
+|  | Tuesday | Chemistry | Covalent bonding, electron sharing, molecular structures and polarity | [PhET – Molecule Polarity](https://phet.colorado.edu/en/simulations/molecule-polarity) + [OpenStax Chemistry 2e – Chapter 7](https://openstax.org/books/chemistry-2e/pages/7-introduction) |
+|  | Wednesday | Cell Biology | Cell membrane structure, phospholipid bilayers and membrane proteins | [OpenStax Biology 2e – Chapter 5](https://openstax.org/books/biology-2e/pages/5-introduction) |
+|  | Thursday | Chemistry | Hydrogen bonds, intermolecular forces and properties of water | [Khan Academy – Intermolecular forces](https://www.khanacademy.org/science/chemistry/states-of-matter-and-intermolecular-forces) |
+|  | Friday | Cell Biology | Diffusion, osmosis, active transport and concentration gradients | [PhET – Diffusion / Membrane channels](https://phet.colorado.edu/en/simulations/filter?subjects=biology) + [OpenStax Biology 2e – Chapter 5](https://openstax.org/books/biology-2e/pages/5-introduction) |
+|  | Saturday | Bridge task | Draw a phospholipid bilayer; explain its behaviour using polarity and intermolecular forces; compare ionic vs covalent bonds | Personal notes + above sources |
+| **3** | Monday | Chemistry | Chemical reactions, reactants, products and balancing equations | [OpenStax Chemistry 2e – Chapter 4](https://openstax.org/books/chemistry-2e/pages/4-introduction) |
+|  | Tuesday | Chemistry | The mole, molar mass and basic stoichiometric calculations | [Khan Academy – Chemical reactions and stoichiometry](https://www.khanacademy.org/science/chemistry/chemical-reactions-stoichiome) |
+|  | Wednesday | Chemistry | Acids, bases, pH and hydrogen ion concentration | [PhET – pH Scale](https://phet.colorado.edu/en/simulations/ph-scale) + [OpenStax Chemistry 2e – Chapter 14](https://openstax.org/books/chemistry-2e/pages/14-introduction) |
+|  | Thursday | Chemistry | Chemical equilibrium, reaction rates, energy changes and **introduction to Gibbs energy (ΔG)** | [OpenStax Chemistry 2e – Chapters 12–13 & 16](https://openstax.org/books/chemistry-2e/pages/12-introduction) |
+|  | Friday | Cell Biology | Enzymes, substrates, active sites and factors affecting enzyme activity | [OpenStax Biology 2e – Chapter 6](https://openstax.org/books/biology-2e/pages/6-introduction) + [Khan Academy – Enzymes](https://www.khanacademy.org/science/biology/energy-and-enzymes) |
+|  | Saturday | Cell Biology | ATP, cellular respiration overview, glycolysis and role of mitochondria | [Khan Academy – Cellular respiration](https://www.khanacademy.org/science/biology/cellular-respiration-and-fermentation) |
+| **4** | Monday | Chemistry | Organic chemistry: carbon atoms and functional groups | [OpenStax Chemistry 2e – Chapter 20](https://openstax.org/books/chemistry-2e/pages/20-introduction) |
+|  | Tuesday | Chemistry | Carbohydrates: monosaccharides, polysaccharides and biological functions | [OpenStax Biology 2e – Chapter 3](https://openstax.org/books/biology-2e/pages/3-introduction) |
+|  | Wednesday | Chemistry | Lipids: fatty acids, triglycerides and phospholipids | [OpenStax Biology 2e – Chapter 3](https://openstax.org/books/biology-2e/pages/3-introduction) |
+|  | Thursday | Chemistry | Amino acids, peptide bonds, proteins and levels of protein structure | [Khan Academy – Macromolecules (proteins)](https://www.khanacademy.org/science/biology/macromolecules) |
+|  | Friday | Cell Biology | DNA, RNA, chromosomes, genes and DNA replication | [OpenStax Biology 2e – Chapter 14](https://openstax.org/books/biology-2e/pages/14-introduction) |
+|  | Saturday | Bridge + Cell | Transcription, translation and protein synthesis; link amino-acid structure to protein levels | [PhET – Gene Expression Essentials](https://phet.colorado.edu/en/simulations/gene-expression-essentials) + [OpenStax Biology 2e – Chapter 15](https://openstax.org/books/biology-2e/pages/15-introduction) |
+| **5** | Monday | Mathematics | Algebra, rearranging equations, fractions, ratios and percentages | [Khan Academy – Algebra basics](https://www.khanacademy.org/math/algebra) |
+|  | Tuesday | Mathematics | SI units, scientific notation and unit conversions (mg, g, kg, mL, L) | [OpenStax College Physics – Chapter 1](https://openstax.org/books/college-physics-2e/pages/1-introduction) |
+|  | Wednesday | Physics | Speed, velocity, acceleration and motion | [OpenStax College Physics – Chapters 2–3](https://openstax.org/books/college-physics-2e/pages/2-introduction) |
+|  | Thursday | Physics | Newton’s laws, forces, equilibrium, friction and basic trigonometry for resolving forces | [OpenStax College Physics – Chapters 4–5](https://openstax.org/books/college-physics-2e/pages/4-introduction) |
+|  | Friday | Physics | Work, energy, power, conservation of energy; pressure and fluids | [OpenStax College Physics – Chapters 7 & 11](https://openstax.org/books/college-physics-2e/pages/7-introduction) |
+|  | Saturday | Physics + Skills | Heat, temperature, heat transfer; waves & sound (qualitative); graph interpretation; simple Google Sheets exercise (conversions + linear plot) | [OpenStax College Physics – Chapters 13–17](https://openstax.org/books/college-physics-2e/pages/13-introduction) + Google Sheets |
+| **6** | Monday | Animal Biology | Animal classification, taxonomy, vertebrates vs invertebrates | [OpenStax Biology 2e – Chapters 26–29](https://openstax.org/books/biology-2e/pages/26-introduction) |
+|  | Tuesday | Biology | Evolution, natural selection and adaptation | [Khan Academy – Evolution and natural selection](https://www.khanacademy.org/science/biology/her/evolution-and-natural-selection) |
+|  | Wednesday | Biology | Phylogenetic trees, evolutionary relationships and biodiversity | [OpenStax Biology 2e – Chapter 20](https://openstax.org/books/biology-2e/pages/20-introduction) |
+|  | Thursday | Ecology | Ecosystems, food chains, food webs and energy flow | [Khan Academy – Ecosystems](https://www.khanacademy.org/science/biology/ecology) |
+|  | Friday | Ecology (NZ) | New Zealand biomes/ecosystems, geological history & biota, conservation and environmental change | [NZ Department of Conservation](https://www.doc.govt.nz/) (search “ecosystems”, “biodiversity”, “conservation”) |
+|  | Saturday | Applied | Animal welfare, human–animal relationships, basic animal production & management principles (NZ context) | [Massey University](https://www.massey.ac.nz/) + DOC pages on wildlife & conservation |
+| **7** | Monday | Chemistry | Molecular interactions, polarity, acids/bases, equilibrium and Gibbs energy | [OpenStax Chemistry 2e](https://openstax.org/books/chemistry-2e/pages/1-introduction) (relevant chapters) |
+|  | Tuesday | Cell Biology | Cell structure, membranes, transport and cellular metabolism | [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/1-introduction) (Ch. 4–6) |
+|  | Wednesday | Cell Biology | Genetics, DNA, RNA, protein synthesis and enzymes | [Khan Academy Biology](https://www.khanacademy.org/science/biology) |
+|  | Thursday | Physics | Fluids, pressure, energy and heat transfer in biological systems | [OpenStax College Physics](https://openstax.org/books/college-physics-2e/pages/1-introduction) |
+|  | Friday | Animal Biology | Animal adaptations, ecology, evolution and environmental influences (incl. NZ) | [NZ DOC](https://www.doc.govt.nz/) + OpenStax Biology |
+|  | Saturday | Integration | Apply Chemistry + Biology + Physics concepts to animal physiology and biological examples | Personal notes + all core resources |
+| **8** | Monday | Chemistry | Atomic structure, bonding, reactions, pH, organic molecules, ΔG | [OpenStax Chemistry 2e](https://openstax.org/books/chemistry-2e/pages/1-introduction) |
+|  | Tuesday | Cell Biology | Cells, membranes, DNA, proteins and metabolism | [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/1-introduction) |
+|  | Wednesday | Physics & Maths | Motion, forces, energy, pressure, heat, units, graphs | [OpenStax College Physics](https://openstax.org/books/college-physics-2e/pages/1-introduction) + Khan Academy Math |
+|  | Thursday | Animal Biology | Evolution, classification, biodiversity, NZ ecology and welfare | [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/1-introduction) + [DOC](https://www.doc.govt.nz/) |
+|  | Friday | Mixed practice | Cross-topic questions linking the four subjects | Personal notes |
+|  | Saturday | Mock examination | Four short subject tests → error log → list remaining gaps | Personal notes + Khan Academy / OpenStax practice questions |
 
-## Recommended Core Resources
+---
 
-1. [Khan Academy – Science](https://www.khanacademy.org/science)
-2. [OpenStax – Free University Textbooks](https://openstax.org/subjects)
-3. [PhET Interactive Simulations](https://phet.colorado.edu/)
-4. [Bozeman Science](https://www.bozemanscience.com/)
-5. [Massey University](https://www.massey.ac.nz/)
+### Core Free Resources (bookmark these)
+- [OpenStax Chemistry 2e](https://openstax.org/details/books/chemistry-2e)
+- [OpenStax Biology 2e](https://openstax.org/details/books/biology-2e)
+- [OpenStax College Physics 2e](https://openstax.org/details/books/college-physics-2e)
+- [Khan Academy Science & Math](https://www.khanacademy.org/)
+- [PhET Interactive Simulations](https://phet.colorado.edu/)
+- [Bozeman Science](https://www.bozemanscience.com/)
+- [NZ Department of Conservation](https://www.doc.govt.nz/)
+- Massey University course pages (for orientation)
 
-
-## Official Massey University BVSc Pre-selection Courses
-
-The following four courses make up the BVSc pre-selection semester.
-
-| Course code | Official course name | Course content and learning outcomes | Official Massey link |
-|---|---|---|---|
-| 123104 | Chemistry for Biological Systems | Atomic and molecular structure, chemical bonding, non-covalent interactions, chemical equilibrium, acids and bases, chemical reactions, Gibbs energy and biological macromolecules. | [Massey – 123104 Chemistry for Biological Systems](https://www.massey.ac.nz/study/courses/chemistry-for-biological-systems-123104/) |
-| 162101 | Cell Biology | Prokaryotic and eukaryotic cells, cellular structures and functions, biochemical components, genetics, DNA, gene expression, inheritance and genomics. | [Massey – 162101 Cell Biology](https://www.massey.ac.nz/study/courses/cell-biology-162101/) |
-| 124103 | Biophysical Principles | Mathematical and physical principles underlying biological phenomena, number, algebra, trigonometry, motion, forces, fluids, heat, waves, unit conversions, graphs and statistical reasoning. | [Massey – 124103 Biophysical Principles](https://www.massey.ac.nz/study/courses/biophysical-principles-124103/) |
-| 199103 | Animals and the Environment | Animal diversity, evolution, phylogenies, biodiversity, animal form and function, New Zealand ecosystems, animal production, management, welfare and conservation. | [Massey – 199103 Animals and the Environment](https://www.massey.ac.nz/study/courses/animals-and-the-environment-199103/) |
-
-
-**Important:** This is a suggested preparation syllabus, not Massey's official teaching sequence. Check the current course outlines and assessment requirements before semester begins.
+**Note:** This is an independent suggested preparation plan, not an official Massey University resource. Always cross-check the current official course outlines before semester starts.
